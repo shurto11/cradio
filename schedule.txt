@@ -1,0 +1,18 @@
+# cradio スケジュールファイル
+# 形式: 曜日 HH:MM イベント名
+#
+# 曜日の書き方:
+#   mon/tue/wed/thu/fri/sat/sun (英語)
+#   月/火/水/木/金/土/日        (日本語)
+#   everyday / 毎日              (毎日)
+#   weekday  / 平日              (月〜金)
+#   weekend  / 休日              (土・日)
+#
+# 例:
+# mon 09:00 微積の授業
+# wed 13:00 英語の授業
+# everyday 07:30 朝のランニング
+# weekday 12:00 昼ごはん
+# fri 18:00 週次レビュー
+
+everyday 08:40 １コマ目開始
